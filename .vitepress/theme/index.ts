@@ -19,7 +19,7 @@ export default {
 			reactionsEnabled: '1',
 			inputPosition: 'top',
 			theme: 'preferred_color_scheme',
-			lang: document.documentElement.lang || navigator.language,
+			lang: import.meta.env.SSR? 'zh-Hans': document.documentElement.lang || navigator.language,
 			loading: 'lazy'
 		};
 		return h(DefaultTheme.Layout, null, {
